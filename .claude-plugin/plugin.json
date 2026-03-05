@@ -1,0 +1,8 @@
+{
+  "name": "linear",
+  "description": "Linear issue tracking integration. Create issues, query backlogs, update statuses, and summarise cycles — all from context, without leaving Claude Code.",
+  "author": {
+    "name": "David Worthley",
+    "email": "david@worthley.com"
+  }
+}
